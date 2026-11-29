@@ -2,7 +2,6 @@
 //! is `tests/plugin/test.wasm`, built from `tests/plugin/src/lib.rs`.
 
 #![cfg(feature = "plugins")]
-#![expect(clippy::unwrap_used, reason = "test helpers")]
 
 use hpt_parser::config::Config;
 use hpt_parser::parquet::{METADATA_KEY, Output, Summary, write};

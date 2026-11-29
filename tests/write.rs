@@ -40,7 +40,6 @@ fn builtin_config() {
 }
 
 #[cfg(feature = "parquet")]
-#[expect(clippy::unwrap_used, reason = "test helpers")]
 mod files {
     use hpt_parser::config::Config;
     use hpt_parser::parquet::{Chunk, METADATA_KEY, Output, Summary, parse_compression, write};

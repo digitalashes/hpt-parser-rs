@@ -2,7 +2,6 @@
 //! notify events.
 
 #![cfg(feature = "cli")]
-#![expect(clippy::unwrap_used, reason = "test helpers")]
 
 use hpt_parser::{Format, Parser};
 use parquet::file::reader::{FileReader, SerializedFileReader};
