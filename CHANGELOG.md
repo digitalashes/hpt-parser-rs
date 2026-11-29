@@ -7,6 +7,15 @@ Notable changes to `hpt-parser`, the library and the command line. The format fo
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-11-29
+
+### Changed
+
+- The release binaries are built with zip 9.8.2, parquet 60.2.0, toml 1.2.3 and bytes
+  1.12.2. For `.zip` input this brings zip's stricter checks of the end of central
+  directory record and its fixed header length checks. The Parquet files are the same
+  bytes apart from the parquet version in the footer.
+
 ## [0.1.4] - 2026-10-25
 
 ### Changed
@@ -100,7 +109,8 @@ The first release.
   pipelines.
 - Release binaries for macOS, Linux and Windows.
 
-[Unreleased]: https://github.com/digitalashes/hpt-parser-rs/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/digitalashes/hpt-parser-rs/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/digitalashes/hpt-parser-rs/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/digitalashes/hpt-parser-rs/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/digitalashes/hpt-parser-rs/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/digitalashes/hpt-parser-rs/compare/v0.1.1...v0.1.2
